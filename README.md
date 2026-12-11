@@ -29,8 +29,12 @@ for this purpose.
 
 
 ### Output:
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
+
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/ecaa0a2e-3628-4da2-9219-31585fb57733" />
+
+<img width="1917" height="1085" alt="image" src="https://github.com/user-attachments/assets/afd68b9c-3e0f-49ac-9472-20fe792d41d0" />
+
+<img width="1917" height="1095" alt="image" src="https://github.com/user-attachments/assets/a364d296-e0fc-4c46-901d-39dd2fa75c3c" />
+
 ### Result:
 Thus, the preprocessing technique on Twitter Data using Rapidminer was implemented successfully.
